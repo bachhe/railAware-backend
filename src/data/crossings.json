@@ -1,0 +1,594 @@
+[
+  {
+    "id": "ABY-TLA-48",
+    "srNo": 1,
+    "lcNo": "48",
+    "section": "ABY-TLA",
+    "lat": 19.270083,
+    "lng": 73.173861
+  },
+  {
+    "id": "TLA-KDV-52",
+    "srNo": 2,
+    "lcNo": "52",
+    "section": "TLA-KDV",
+    "lat": 19.311444,
+    "lng": 73.216778
+  },
+  {
+    "id": "TLA-KDV-54",
+    "srNo": 3,
+    "lcNo": "54",
+    "section": "TLA-KDV",
+    "lat": 19.329778,
+    "lng": 73.214667
+  },
+  {
+    "id": "TLA-KDV-55",
+    "srNo": 4,
+    "lcNo": "55",
+    "section": "TLA-KDV",
+    "lat": 19.341694,
+    "lng": 73.213306
+  },
+  {
+    "id": "TLA-KDV-57",
+    "srNo": 5,
+    "lcNo": "57",
+    "section": "TLA-KDV",
+    "lat": 19.353667,
+    "lng": 73.213833
+  },
+  {
+    "id": "KDV-VSD-58",
+    "srNo": 6,
+    "lcNo": "58",
+    "section": "KDV-VSD",
+    "lat": 19.358583,
+    "lng": 73.223306
+  },
+  {
+    "id": "VSD-ASO-65",
+    "srNo": 7,
+    "lcNo": "65",
+    "section": "VSD-ASO",
+    "lat": 19.416444,
+    "lng": 73.29325
+  },
+  {
+    "id": "ASO-ATG-69",
+    "srNo": 8,
+    "lcNo": "69",
+    "section": "ASO-ATG",
+    "lat": 19.488361,
+    "lng": 73.330611
+  },
+  {
+    "id": "THS-KE-73",
+    "srNo": 9,
+    "lcNo": "73",
+    "section": "THS-KE",
+    "lat": 19.578806,
+    "lng": 73.390806
+  },
+  {
+    "id": "ULNR-ABH-4",
+    "srNo": 10,
+    "lcNo": "4",
+    "section": "ULNR-ABH",
+    "lat": 19.213583,
+    "lng": 73.175528
+  },
+  {
+    "id": "ABH-BUD-7",
+    "srNo": 11,
+    "lcNo": "7",
+    "section": "ABH-BUD",
+    "lat": 19.189194,
+    "lng": 73.211139
+  },
+  {
+    "id": "BUD-VGI-16",
+    "srNo": 12,
+    "lcNo": "16",
+    "section": "BUD-VGI",
+    "lat": 19.102167,
+    "lng": 73.285056
+  },
+  {
+    "id": "BUD-VGI-17",
+    "srNo": 13,
+    "lcNo": "17",
+    "section": "BUD-VGI",
+    "lat": 19.095778,
+    "lng": 73.298833
+  },
+  {
+    "id": "VGI-SHLU-18",
+    "srNo": 14,
+    "lcNo": "18",
+    "section": "VGI-SHLU",
+    "lat": 19.081194,
+    "lng": 73.311833
+  },
+  {
+    "id": "VGI-SHLU-19",
+    "srNo": 15,
+    "lcNo": "19",
+    "section": "VGI-SHLU",
+    "lat": 19.0695,
+    "lng": 73.317
+  },
+  {
+    "id": "SHLU-NRL-20",
+    "srNo": 16,
+    "lcNo": "20",
+    "section": "SHLU-NRL",
+    "lat": 19.044861,
+    "lng": 73.316806
+  },
+  {
+    "id": "NRL-BVS-21",
+    "srNo": 17,
+    "lcNo": "21",
+    "section": "NRL-BVS",
+    "lat": 19.022472,
+    "lng": 73.319111
+  },
+  {
+    "id": "NRL-BVS-22",
+    "srNo": 18,
+    "lcNo": "22",
+    "section": "NRL-BVS",
+    "lat": 18.997861,
+    "lng": 73.330778
+  },
+  {
+    "id": "NRL-BVS-23",
+    "srNo": 19,
+    "lcNo": "23",
+    "section": "NRL-BVS",
+    "lat": 18.975194,
+    "lng": 73.331333
+  },
+  {
+    "id": "BVS-KJT-25",
+    "srNo": 20,
+    "lcNo": "25",
+    "section": "BVS-KJT",
+    "lat": 18.948583,
+    "lng": 73.331333
+  },
+  {
+    "id": "BVS-KJT-26",
+    "srNo": 21,
+    "lcNo": "26",
+    "section": "BVS-KJT",
+    "lat": 18.938222,
+    "lng": 73.328528
+  },
+  {
+    "id": "BVS-KJT-27",
+    "srNo": 22,
+    "lcNo": "27",
+    "section": "BVS-KJT",
+    "lat": 18.92575,
+    "lng": 73.325111
+  },
+  {
+    "id": "MHC-KAD-29",
+    "srNo": 23,
+    "lcNo": "29",
+    "section": "MHC-KAD",
+    "lat": 18.755139,
+    "lng": 73.3745
+  },
+  {
+    "id": "KAD-LNL-30",
+    "srNo": 24,
+    "lcNo": "30",
+    "section": "KAD-LNL",
+    "lat": 18.758917,
+    "lng": 73.384361
+  },
+  {
+    "id": "KAD-LNL-31",
+    "srNo": 25,
+    "lcNo": "31",
+    "section": "KAD-LNL",
+    "lat": 18.754194,
+    "lng": 73.401
+  },
+  {
+    "id": "LNL-MVL-32",
+    "srNo": 26,
+    "lcNo": "32",
+    "section": "LNL-MVL",
+    "lat": 18.747639,
+    "lng": 73.415306
+  },
+  {
+    "id": "LNL-MVL-34",
+    "srNo": 27,
+    "lcNo": "34",
+    "section": "LNL-MVL",
+    "lat": 18.743889,
+    "lng": 73.433167
+  },
+  {
+    "id": "DTCC-1A",
+    "srNo": 28,
+    "lcNo": "1A",
+    "section": "DTCC",
+    "lat": 19.189306,
+    "lng": 73.055028
+  },
+  {
+    "id": "DIVA-NILJE-1",
+    "srNo": 29,
+    "lcNo": "1",
+    "section": "DIVA-NILJE",
+    "lat": 19.183139,
+    "lng": 73.064361
+  },
+  {
+    "id": "NILJE-TPND-6",
+    "srNo": 30,
+    "lcNo": "6",
+    "section": "NILJE-TPND",
+    "lat": 19.117278,
+    "lng": 73.083528
+  },
+  {
+    "id": "TPND-KLMG-11",
+    "srNo": 31,
+    "lcNo": "11",
+    "section": "TPND-KLMG",
+    "lat": 19.064528,
+    "lng": 73.094944
+  },
+  {
+    "id": "PNVL-DAPOLI-23",
+    "srNo": 32,
+    "lcNo": "23",
+    "section": "PNVL-DAPOLI",
+    "lat": 18.978333,
+    "lng": 73.096139
+  },
+  {
+    "id": "PNVL-DAPOLI-25",
+    "srNo": 33,
+    "lcNo": "25",
+    "section": "PNVL-DAPOLI",
+    "lat": 18.968861,
+    "lng": 73.063194
+  },
+  {
+    "id": "KOPAR-UBC-1",
+    "srNo": 35,
+    "lcNo": "1",
+    "section": "KOPAR-UBC",
+    "lat": 19.225528,
+    "lng": 73.076944
+  },
+  {
+    "id": "PNVL-SMTN-1",
+    "srNo": 38,
+    "lcNo": "1",
+    "section": "PNVL-SMTN",
+    "lat": 18.97675,
+    "lng": 73.136111
+  },
+  {
+    "id": "SMTN-RSYI-2",
+    "srNo": 39,
+    "lcNo": "2",
+    "section": "SMTN-RSYI",
+    "lat": 18.933389,
+    "lng": 73.145389
+  },
+  {
+    "id": "RSYI-5",
+    "srNo": 40,
+    "lcNo": "5",
+    "section": "RSYI",
+    "lat": 18.880167,
+    "lng": 73.152778
+  },
+  {
+    "id": "APTA-JITE-6",
+    "srNo": 41,
+    "lcNo": "6",
+    "section": "APTA-JITE",
+    "lat": 18.838944,
+    "lng": 73.098667
+  },
+  {
+    "id": "APTA-6A",
+    "srNo": 42,
+    "lcNo": "6A",
+    "section": "APTA",
+    "lat": 18.870417,
+    "lng": 73.15425
+  },
+  {
+    "id": "JITE-HMRR-10",
+    "srNo": 43,
+    "lcNo": "10",
+    "section": "JITE-HMRR",
+    "lat": 18.795417,
+    "lng": 73.078667
+  },
+  {
+    "id": "JITE-HMRR-11",
+    "srNo": 44,
+    "lcNo": "11",
+    "section": "JITE-HMRR",
+    "lat": 18.788528,
+    "lng": 73.078278
+  },
+  {
+    "id": "HMRR-PEN-13",
+    "srNo": 45,
+    "lcNo": "13",
+    "section": "HMRR-PEN",
+    "lat": 18.78075,
+    "lng": 73.080528
+  },
+  {
+    "id": "PEN-KASU-22",
+    "srNo": 46,
+    "lcNo": "22",
+    "section": "PEN-KASU",
+    "lat": 18.712278,
+    "lng": 73.055028
+  },
+  {
+    "id": "PEN-KASU-23",
+    "srNo": 47,
+    "lcNo": "23",
+    "section": "PEN-KASU",
+    "lat": 18.706722,
+    "lng": 73.050278
+  },
+  {
+    "id": "PEN-KASU-24",
+    "srNo": 48,
+    "lcNo": "24",
+    "section": "PEN-KASU",
+    "lat": 18.702139,
+    "lng": 73.050111
+  },
+  {
+    "id": "PEN-KASU-25",
+    "srNo": 49,
+    "lcNo": "25",
+    "section": "PEN-KASU",
+    "lat": 18.691722,
+    "lng": 73.052111
+  },
+  {
+    "id": "PEN-KASU-26",
+    "srNo": 50,
+    "lcNo": "26",
+    "section": "PEN-KASU",
+    "lat": 18.68725,
+    "lng": 73.056722
+  },
+  {
+    "id": "PEN-KASU-27",
+    "srNo": 51,
+    "lcNo": "27",
+    "section": "PEN-KASU",
+    "lat": 18.681722,
+    "lng": 73.062889
+  },
+  {
+    "id": "PEN-KASU-30",
+    "srNo": 52,
+    "lcNo": "30",
+    "section": "PEN-KASU",
+    "lat": 18.662722,
+    "lng": 73.072139
+  },
+  {
+    "id": "PEN-KASU-31",
+    "srNo": 53,
+    "lcNo": "31",
+    "section": "PEN-KASU",
+    "lat": 18.655417,
+    "lng": 73.074028
+  },
+  {
+    "id": "PEN-KASU-32",
+    "srNo": 54,
+    "lcNo": "32",
+    "section": "PEN-KASU",
+    "lat": 18.652306,
+    "lng": 73.075361
+  },
+  {
+    "id": "KASU-NGTN-35",
+    "srNo": 55,
+    "lcNo": "35",
+    "section": "KASU-NGTN",
+    "lat": 18.626444,
+    "lng": 73.085694
+  },
+  {
+    "id": "KASU-NGTN-40",
+    "srNo": 56,
+    "lcNo": "40",
+    "section": "KASU-NGTN",
+    "lat": 18.597556,
+    "lng": 73.110583
+  },
+  {
+    "id": "KASU-NGTN-41",
+    "srNo": 57,
+    "lcNo": "41",
+    "section": "KASU-NGTN",
+    "lat": 18.578028,
+    "lng": 73.11925
+  },
+  {
+    "id": "KASU-NGTN-42",
+    "srNo": 58,
+    "lcNo": "42",
+    "section": "KASU-NGTN",
+    "lat": 18.570306,
+    "lng": 73.122667
+  },
+  {
+    "id": "KASU-NGTN-42A",
+    "srNo": 59,
+    "lcNo": "42A",
+    "section": "KASU-NGTN",
+    "lat": 18.562667,
+    "lng": 73.126389
+  },
+  {
+    "id": "KASU-NGTN-43",
+    "srNo": 60,
+    "lcNo": "43",
+    "section": "KASU-NGTN",
+    "lat": 18.552806,
+    "lng": 73.134139
+  },
+  {
+    "id": "NGTN-44",
+    "srNo": 61,
+    "lcNo": "44",
+    "section": "NGTN",
+    "lat": 18.544806,
+    "lng": 73.139417
+  },
+  {
+    "id": "NGTN-NIDI-46",
+    "srNo": 62,
+    "lcNo": "46",
+    "section": "NGTN-NIDI",
+    "lat": 18.512694,
+    "lng": 73.130639
+  },
+  {
+    "id": "NGTN-NIDI-47",
+    "srNo": 63,
+    "lcNo": "47",
+    "section": "NGTN-NIDI",
+    "lat": 18.486083,
+    "lng": 73.113528
+  },
+  {
+    "id": "NIDI-ROHA-52",
+    "srNo": 64,
+    "lcNo": "52",
+    "section": "NIDI-ROHA",
+    "lat": 18.45425,
+    "lng": 73.109667
+  },
+  {
+    "id": "NIDI-ROHA-57",
+    "srNo": 65,
+    "lcNo": "57",
+    "section": "NIDI-ROHA",
+    "lat": 18.448056,
+    "lng": 73.119417
+  },
+  {
+    "id": "DW-29",
+    "srNo": 72,
+    "lcNo": "29",
+    "section": "DW",
+    "lat": 19.188361,
+    "lng": 73.040806
+  },
+  {
+    "id": "SVE-7",
+    "srNo": 73,
+    "lcNo": "7",
+    "section": "SVE",
+    "lat": 19.000167,
+    "lng": 72.855028
+  },
+  {
+    "id": "CHF-1",
+    "srNo": 74,
+    "lcNo": "1",
+    "section": "CHF",
+    "lat": 19.053056,
+    "lng": 72.869083
+  },
+  {
+    "id": "CLA-9",
+    "srNo": 75,
+    "lcNo": "9",
+    "section": "CLA",
+    "lat": 19.067167,
+    "lng": 72.88275
+  },
+  {
+    "id": "TMBY-2A",
+    "srNo": 76,
+    "lcNo": "2A",
+    "section": "TMBY",
+    "lat": 19.027889,
+    "lng": 72.897028
+  },
+  {
+    "id": "TMBY-2B",
+    "srNo": 77,
+    "lcNo": "2B",
+    "section": "TMBY",
+    "lat": 19.027889,
+    "lng": 72.897028
+  },
+  {
+    "id": "TMBY-4",
+    "srNo": 78,
+    "lcNo": "4",
+    "section": "TMBY",
+    "lat": 19.007056,
+    "lng": 72.898417
+  },
+  {
+    "id": "NRL-MAE-1",
+    "srNo": 87,
+    "lcNo": "1",
+    "section": "NRL-MAE",
+    "lat": 19.026083,
+    "lng": 73.318139
+  },
+  {
+    "id": "NRL-MAE-2",
+    "srNo": 88,
+    "lcNo": "2",
+    "section": "NRL-MAE",
+    "lat": 19.022972,
+    "lng": 73.317611
+  },
+  {
+    "id": "NRL-MAE-3",
+    "srNo": 89,
+    "lcNo": "3",
+    "section": "NRL-MAE",
+    "lat": 19.017167,
+    "lng": 73.319917
+  },
+  {
+    "id": "NRL-MAE-10",
+    "srNo": 96,
+    "lcNo": "10",
+    "section": "NRL-MAE",
+    "lat": 19.001556,
+    "lng": 73.281889
+  },
+  {
+    "id": "NRL-MAE-11",
+    "srNo": 97,
+    "lcNo": "11",
+    "section": "NRL-MAE",
+    "lat": 19.001556,
+    "lng": 73.281889
+  }
+]
